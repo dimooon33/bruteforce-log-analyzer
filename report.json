@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-08-26T15:17:30.222373",
+  "alerts": [
+    {
+      "ip": "185.220.101.47",
+      "attempts_in_window": 5,
+      "window_start": "2026-08-26T03:10:05",
+      "window_end": "2026-08-26T03:10:20",
+      "targeted_users": [
+        "admin",
+        "oracle",
+        "root"
+      ],
+      "total_failed_attempts_from_ip": 12
+    }
+  ],
+  "possible_compromise": [
+    {
+      "ip": "185.220.101.47",
+      "user": "root",
+      "timestamp": "2026-08-26T03:10:42"
+    }
+  ]
+}
